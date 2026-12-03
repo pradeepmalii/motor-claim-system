@@ -3,3 +3,17 @@ spring:
     name: motor-claim-system
 
 
+  datasource:
+   url: ${DB_URL:jdbc:postgresql://localhost:5432/mcsDB}
+   username: ${DB_USER}
+   password: ${DB_PASS}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+
+server:
+  port: 8081
+
