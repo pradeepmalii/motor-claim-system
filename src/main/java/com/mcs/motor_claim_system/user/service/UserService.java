@@ -10,4 +10,5 @@ public interface UserService {
     UserResponse registerCustomer(UserRegistrationRequest request);
 
 
+    UserResponse getCurrentUser(String email);
 }
